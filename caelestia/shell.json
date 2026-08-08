@@ -1,0 +1,51 @@
+{
+    "appearance": {
+        "anim": {
+            "durations": {
+                "scale": 0.5
+            }
+        },
+        "deformScale": 0
+    },
+    "background": {
+        "enabled": true,
+        "visualiser": {
+            "enabled": false
+        },
+        "wallpaperEnabled": true
+    },
+    "general": {
+        "apps": {
+            "audio": [
+                "pwvucontrol"
+            ],
+            "explorer": [
+                "dolphin"
+            ],
+            "playback": [
+                "vlc"
+            ],
+            "terminal": [
+                "kitty"
+            ]
+        },
+        "idle": {
+            "timeouts": [
+            ]
+        }
+    },
+    "launcher": {
+        "favouriteApps": [
+            "lichess",
+            "net\\.lutris\\.Lutris\\.desktop"
+        ],
+        "hiddenApps": [
+        ]
+    },
+    "services": {
+        "audioIncrement": 0.05,
+        "brightnessIncrement": 0.05,
+        "smartScheme": false,
+        "visualiserBars": 0
+    }
+}
